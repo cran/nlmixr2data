@@ -1,6 +1,6 @@
 Package: nlmixr2data
 Title: Nonlinear Mixed Effects Models in Population PK/PD, Data
-Version: 2.0.9
+Version: 2.0.10
 Authors@R: c(person("Matthew","Fidler",
       role = c("aut", "cre"), email = "matthew.fidler@gmail.com",
       comment=c(ORCID="0000-0001-8538-6691")),
@@ -17,6 +17,7 @@ Authors@R: c(person("Matthew","Fidler",
       person("", "Rodriguez-Vera", role="ctb"),
       person("D", "Gaver", role="ctb"),
       person("Yuan", "Xiong", role="ctb"),
+      person("Jan", "Rohleff", role="ctb"),
       person("Wenping", "Wang",
             role = "aut", email = "wwang8198@gmail.com")
       )
@@ -29,16 +30,17 @@ Description: Datasets for 'nlmixr2' and 'rxode2'. 'nlmixr2' is used for fitting 
     (Wang, Hallow, and James 2015 <doi:10.1002/psp4.12052>).
 License: GPL (>= 3)
 Encoding: UTF-8
-RoxygenNote: 7.2.3
-Depends: R (>= 2.10)
+Depends: R (>= 3.5.0)
 LazyData: true
 BugReports: https://github.com/nlmixr2/nlmixr2data/issues/
 URL: https://nlmixr2.github.io/nlmixr2data/,
         https://github.com/nlmixr2/nlmixr2data/
+Config/roxygen2/version: 8.0.0
 NeedsCompilation: no
-Packaged: 2024-01-31 19:55:55 UTC; matt
-Author: Matthew Fidler [aut, cre] (<https://orcid.org/0000-0001-8538-6691>),
-  Rik Schoemaker [ctb] (<https://orcid.org/0000-0002-7538-3005>),
+Packaged: 2026-07-10 16:08:19 UTC; matt-fidler
+Author: Matthew Fidler [aut, cre] (ORCID:
+    <https://orcid.org/0000-0001-8538-6691>),
+  Rik Schoemaker [ctb] (ORCID: <https://orcid.org/0000-0002-7538-3005>),
   Kyle Baron [ctb],
   Thierry Wendling [ctb],
   Ted Grasella [ctb],
@@ -49,7 +51,8 @@ Author: Matthew Fidler [aut, cre] (<https://orcid.org/0000-0001-8538-6691>),
   Rodriguez-Vera [ctb],
   D Gaver [ctb],
   Yuan Xiong [ctb],
+  Jan Rohleff [ctb],
   Wenping Wang [aut]
 Maintainer: Matthew Fidler <matthew.fidler@gmail.com>
 Repository: CRAN
-Date/Publication: 2024-01-31 20:40:02 UTC
+Date/Publication: 2026-07-10 17:00:02 UTC
